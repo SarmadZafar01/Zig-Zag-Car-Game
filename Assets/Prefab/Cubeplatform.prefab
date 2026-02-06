@@ -146,3 +146,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8359d9964e48c4499eca518c1dca39c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  pltformBlaster: {fileID: 3863120342669681720, guid: d9cef81bd834eae43aa1ecababe43cf9, type: 3}
+  Dimond: {fileID: 8832128132947957282, guid: 0820edf2752eafd4ead385326dff41ff, type: 3}
+  star: {fileID: 5251360935166378535, guid: fd007c482bcc2d543a41f71f1e176f7e, type: 3}

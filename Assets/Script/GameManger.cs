@@ -117,4 +117,19 @@ public class GameManger : MonoBehaviour
     {
         SceneManager.LoadScene("Level");
     }
+
+
+    public void getStar()
+    {
+        int newStar = TotalStar++;
+        PlayerPrefs.SetInt("totalStar", newStar);
+        StarText.text= TotalStar.ToString();
+    }
+
+    public void getDiamon()
+    {
+        int newDiamon = totalDimond++;
+        PlayerPrefs.SetInt("totalDimond", newDiamon);
+        DimondText.text = totalDimond.ToString();
+    }
 }

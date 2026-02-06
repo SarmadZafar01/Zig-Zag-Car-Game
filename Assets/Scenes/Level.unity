@@ -1490,6 +1490,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   traget: {fileID: 833898880}
   FolloSpeed: 5
+  lerpTime: 0.14
+  myColor:
+  - {r: 0.5952179, g: 0, b: 0.8050314, a: 0}
+  - {r: 0.5471698, g: 0.22475658, b: 0.14625598, a: 0}
+  - {r: 0, g: 0.670233, b: 0.8039216, a: 0}
+  - {r: 0.21842167, g: 0.18788804, b: 0.6289307, a: 0}
+  - {r: 0.08230629, g: 0.8039216, b: 0, a: 0}
+  - {r: 0.42209208, g: 0.07309829, b: 0.70440245, a: 0}
+  - {r: 0.7058824, g: 0.35966542, b: 0.07450979, a: 0}
 --- !u!1 &1021185995
 GameObject:
   m_ObjectHideFlags: 0
@@ -2310,6 +2319,10 @@ PrefabInstance:
     - target: {fileID: 7333639725927385866, guid: 4ee2c165604934240846a550b16caeb3, type: 3}
       propertyPath: m_Name
       value: Jeep2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7333639725927385866, guid: 4ee2c165604934240846a550b16caeb3, type: 3}
+      propertyPath: m_TagString
+      value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 8223323314777501813, guid: 4ee2c165604934240846a550b16caeb3, type: 3}
       propertyPath: m_LocalPosition.x
